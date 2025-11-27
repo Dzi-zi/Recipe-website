@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible"      content="IE=edge">
+    <meta name="viewport"                   content="width=device-width, initial-scale=1.0">
+    <meta name="author"                     content="Dzifa Matrevi Adzoa">
+    <meta name="keywords"                   content="Website + Recipe + Search">
+    <meta name="description"                content="Website that finds recipes">
+  
+    <link rel="stylesheet" href="styles.css" type="text/css">
+
+    <link href="Fonts/css/all.css" rel="stylesheet"  type="text/css">
+  
+    <link href="images/Restaurant.jpg" rel="icon">
+    <title> Recent</title>
+</head>
+
+<body>
+  <header>
+
+    <a href="#" class="logo">SunnyBites</a>
+
+    <nav class="navbar sidebar">
+    
+      <a href="index.html">Home</a>
+      <a href="services.html">Our Recipes</a>
+      <a href="recent.html">Recent</a>
+      <a href="contact.html">Contact</a>
+      <a href="sitemap.html">Site Map</a>
+    </nav>
+  
+  <div class="icons">
+    <!-- <i class="fa-solid fa-magnifying-glass"></i> -->
+    <input type="search"  name="search"  class="search-box" placeholder="Search for Recipes" required>
+    <a href="#" class="fas fa-user"></a>
+</div>
+
+<div class="hidden">
+    <button
+      id="menu-toggle"
+      class=" button"
+      onclick="toggleSidebar()"
+
+    >
+      <svg
+        id="menu-icon"
+        class="w-6 h-6"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M4 6h16M4 12h16m-7 6h7"
+        ></path>
+      </svg>
+      <svg
+        id="close-icon"
+        class="w-6 h-6 hidden"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M6 18L18 6M6 6l12 12"
+        ></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+  <main>
+    <h2>Check Out Our Recent Dishes</h2>
+       <div style="display: inline-flex;">
+      <img src='images/Jollof.webp' width='300px'><a href='recipe1.html' style="font-size: 20px;">
+        <p>Jollof Rice</p></a>
+      <img src='images/cupcake.webp' width='300px'><a href='recipe2.html' style="font-size: 20px;">
+        <p>Cupcake</p></a>
+      <img src='images/Ice cream.webp' width='300px'><a href='recipe3.html' style="font-size: 20px;">
+        <p>Ice Cream</p></a>
+      </div>
+        <p>
+
+        </p>
+  </main>
+
+  
+    <section class="footer">
+      <div class="box-container">
+         <div class="box">
+             <h3>Quick Links</h3>
+             <a href="#">Home</a>
+             <a href="#">About</a>
+             <a href="#">All Food</a>
+             <a href="#">Reviews</a>
+             <a href="#">Contact us</a>
+         </div>
+ 
+         <div class="box">
+             <h3>Extra Links</h3>
+             <a href="#">our account</a>
+             <a href="#">my food</a>
+             <a href="#">best food</a>
+         </div>
+ 
+         <div class="box">
+             <h3>Locations</h3>
+             <a href="#">Toronto</a>
+             <a href="#">Missisauga</a>
+             <a href="#">Scarborough</a>
+             <a href="#">Peterborough</a>
+             <a href="#">Downtown Toronto</a>
+         </div>
+ 
+         <div class="box">
+             <h3>Contact Info</h3>
+             <a href="#">(+437)-267-7358</a>
+             <a href="#">dmatrevi@my.centennialcollege.ca</a>
+             <a href="#">Toronto, Ontario</a>
+             <img src="images/credit card.jpg" alt="">
+         </div>
+ 
+         <div class="credit"> Made by <span> Matrevi Adzoa Dzifa</span> |&copy; all rights reserved</div>
+      </div>
+  
+</body>
+</html>

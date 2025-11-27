@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible"      content="IE=edge">
+    <meta name="viewport"                   content="width=device-width, initial-scale=1.0">
+    <meta name="author"                     content="Dzifa Matrevi Adzoa">
+    <meta name="keywords"                   content="Website + Recipe + Search">
+    <meta name="description"                content="Website that finds recipes">
+  
+  <link rel="stylesheet" href="styles.css" type="text/css">
+
+  <link href="Fonts/css/all.css" rel="stylesheet"  type="text/css">
+
+  <link href="images/Restaurant.jpg" rel="icon">
+  <title> Term Project - Sunny Bites Restaurant</title>
+</head>
+
+<body>
+  <header>
+
+    <a href="#" class="logo">SunnyBites</a>
+
+    <nav class="navbar sidebar">
+    
+      <a href="index.html">Home</a>
+      <a href="services.html">Our Recipes</a>
+      <a href="recent.html">Recent</a>
+      <a href="contact.html">Contact</a>
+      <a href="sitemap.html">Site Map</a>
+    </nav>
+  
+  <div class="icons">
+    <!-- <i class="fa-solid fa-magnifying-glass"></i> -->
+    <input type="search"  name="search"  class="search-box" placeholder="Search for Recipes" required>
+    <a href="#" class="fas fa-user"></a>
+</div>
+
+<div class="hidden">
+    <button
+      id="menu-toggle"
+      class=" button"
+      onclick="toggleSidebar()"
+
+    >
+      <svg
+        id="menu-icon"
+        class="w-6 h-6"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M4 6h16M4 12h16m-7 6h7"
+        ></path>
+      </svg>
+      <svg
+        id="close-icon"
+        class="w-6 h-6 hidden"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M6 18L18 6M6 6l12 12"
+        ></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+
+
+  
+
+    <section class="home" id="home">
+        <div class="content">
+        <h1>FIND ANY Recipe</h1>
+        <p> Here at Sunny Bites, we aim at pleasing the tastebuds with sensational experiences. </p>
+        <a href="#" class="btn">Search now</a>
+    </div>
+    </section>
+    
+    <!-- <img src="Restaurant.jpg" alt="Restaurant" width="800px"> -->
+
+    <section class="our" id="our">
+      <h1 class="heading"> <span>Our</span> Mission </h1>
+      <div class="row">
+           <div class="video-container">
+              <video src="Hands down one of the most beautiful floral restaurant in Watford.-- I visited this stunning restaurant last month and have been obsessed since then for how absolutely gorgeous this place actually i(MP4)_1.mp4" loop autoplay muted></video>
+              <h3>Flawless Service</h3>
+          </div>
+          
+  
+          <div class="content">
+              <h3>Why Choose Us?</h3>
+              <p>Well you dont have that much of a choice.</p>
+              <p>We are the best chance you have at fixing that problem,
+                  so go ahead, ye shall see. But we are here 
+                  to serve delicious, fresh, and healthy meals from around the world.</p>
+              <a href="#" class="btn">Learn More?</a>
+  
+          </div>
+      </div>
+  </section>
+
+
+  <section class="icons-container">
+    <div class="icons">
+        <img src="images/Discountss.png" alt="">
+        <div class="info">
+            <h3>Discounts</h3>
+            <span>on the first sale</span>
+        </div>
+    </div>
+
+    <div class="icons">
+        <img src="images/offers and gifts.jpg" alt="">
+        <div class="info">
+            <h3>Offers and Gifts</h3>
+            <span>for devoted clientel</span>
+        </div>
+    </div>
+
+    <div class="icons">
+        <img src="images/padlock.jpg" alt="">
+        <div class="info">
+            <h3>Secure Payments</h3>
+            <span>Enforced by Centennial College</span>
+        </div>
+    </div>
+
+    <div class="icons">
+        <img src="images/moneybag.jpg" alt="">
+        <div class="info">
+            <h3>Refunds</h3>
+            <span>Enforced by Centennial College</span>
+        </div>
+    </div>
+   
+
+    
+  <section class="reviews" id="reviews">
+    <h1 class="heading"> Clients <span> reviews </span></h1>
+
+    <div class="box-container">
+        <div class="box">
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <p>Big Dris here, just here to tell you that if you want a meal well done,
+                you gotta come here. These guys have EVERYTHING you need, you can't ask for a better
+                food site.
+            </p>
+                <div class="user">
+                    <img src="images/Idris.jpg" alt="">
+                    <div class="user-info">
+                    <h3>Idris Elba</h3>
+                        <span>@BigDris</span>
+                    </div>
+                </div>
+
+                <span class="fas fa-quote-right"></span>
+        </div>
+
+        <div class="box">
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+            </div>
+            <p>Normally, I wouldn't mind places like this. But these people have really impressed me.
+                After my daughter-in-law disrespected me, I was getting ready to show her higher fire.
+                And a comrade of mine told me about this site to check, and as I am typing this, that 
+                pest is running around in market like the fowl she acts like. You people are good in your field. If not 
+                for the nonsense questions the cashier was asking me, you would have gotten 5 stars. Learn to mind
+                your business.
+            </p>
+                <div class="user">
+                    <img src="images/Patience.jpg" alt="">
+                    <div class="user-info">
+                    <h3>Patience Ozorkwor</h3>
+                        <span>@MamaG</span>
+                    </div>
+                </div>
+
+                <span class="fas fa-quote-right"></span>
+        </div>
+
+        <div class="box">
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <i class="far fa-star"></i>
+                <i class="far fa-star"></i>
+                <!--to get an empty star-->
+                <i class="far fa-star"></i>
+            </div>
+            <p>You people want to test the the power of The lead Gentleman eh? Hmmm, You don't know who
+                you're dealing with. Imagine these people told me that they cannot put special spice for 
+                me to use in my food. Mtchew. Who are you to tell me what is legal and what is not?
+                When I catch one of you people eh. You shall see.
+            </p>
+                <div class="user">
+                    <img src="images/Kanayo.jpg" alt="">
+                    <div class="user-info">
+                    <h3>Kanayo o. Kanayo</h3>
+                        <span>@TheGentleman</span>
+                    </div>
+                </div>
+
+                <span class="fas fa-quote-right"></span>
+        </div>
+
+        <div class="box">
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                
+            </div>
+            <p> Awesome. I never have to rely on random online tips anymore. </p>
+                <div class="user">
+                    <img src="images/Yvonne.jpg" alt="">
+                    <div class="user-info">
+                    <h3>Yvonne Nelson</h3>
+                        <span>@IamYvonneNelson</span>
+                    </div>
+                </div>
+
+                
+        </div>
+    </div>
+</section>
+
+    
+    
+  
+
+  
+
+    <section class="footer">
+        <div class="box-container">
+           <div class="box">
+               <h3>Quick Links</h3>
+               <a href="#">Home</a>
+               <a href="#">About</a>
+               <a href="#">All Food</a>
+               <a href="#">Reviews</a>
+               <a href="#">Contact us</a>
+           </div>
+   
+           <div class="box">
+               <h3>Extra Links</h3>
+               <a href="#">our account</a>
+               <a href="#">my food</a>
+               <a href="#">best food</a>
+           </div>
+   
+           <div class="box">
+               <h3>Locations</h3>
+               <a href="#">Toronto</a>
+               <a href="#">Missisauga</a>
+               <a href="#">Scarborough</a>
+               <a href="#">Peterborough</a>
+               <a href="#">Downtown Toronto</a>
+           </div>
+   
+           <div class="box">
+               <h3>Contact Info</h3>
+               <a href="#">(+437)-267-7358</a>
+               <a href="#">dmatrevi@my.centennialcollege.ca</a>
+               <a href="#">Toronto, Ontario</a>
+               <img src="images/credit card.jpg" alt="">
+           </div>
+   
+           <div class="credit"> Made by <span> Matrevi Adzoa Dzifa</span> |&copy; all rights reserved</div>
+        </div>
+       </section>
+
+  
+</body>
+</html>

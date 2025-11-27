@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible"      content="IE=edge">
+    <meta name="viewport"                   content="width=device-width, initial-scale=1.0">
+    <meta name="author"                     content="Dzifa Matrevi Adzoa">
+    <meta name="keywords"                   content="Website + Recipe + Search">
+    <meta name="description"                content="Website that finds recipes">
+  
+  <link rel="stylesheet" href="styles.css" type="text/css">
+
+  <link href="Fonts/css/all.css" rel="stylesheet"  type="text/css">
+
+  <link href="images/Restaurant.jpg" rel="icon">
+  <title> Contact </title>
+</head>
+
+<body>
+  <header>
+
+    <a href="#" class="logo">SunnyBites</a>
+
+    <nav class="navbar sidebar">
+    
+      <a href="index.html">Home</a>
+      <a href="services.html">Our Recipes</a>
+      <a href="recent.html">Recent</a>
+      <a href="contact.html">Contact</a>
+      <a href="sitemap.html">Site Map</a>
+    </nav>
+  
+  <div class="icons">
+    <!-- <i class="fa-solid fa-magnifying-glass"></i> -->
+    <input type="search"  name="search"  class="search-box" placeholder="Search for Recipes" required>
+    <a href="#" class="fas fa-user"></a>
+</div>
+
+<div class="hidden">
+    <button
+      id="menu-toggle"
+      class=" button"
+      onclick="toggleSidebar()"
+
+    >
+      <svg
+        id="menu-icon"
+        class="w-6 h-6"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M4 6h16M4 12h16m-7 6h7"
+        ></path>
+      </svg>
+      <svg
+        id="close-icon"
+        class="w-6 h-6 hidden"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M6 18L18 6M6 6l12 12"
+        ></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+  
+  <main>
+    
+    <section class="contact" id="contact">
+
+    <h1 class="heading">Join <span>Us</span></h1>
+
+    <div class="box-container">
+    
+    <form action="#" class="form">
+        <div class="input-box">
+            <label>First Name</label>
+            <input type="text" placeholder="Enter first name" required>
+        </div>
+
+        <div class="input-box">
+            <label>Last Name</label>
+            <input type="text" placeholder="Enter last name" required>
+        </div>
+
+        <div class="input-box">
+            <label>Middle Name</label>
+            <input type="text" placeholder="Enter Middle name" required>
+        </div>
+
+        <div class="input-box">
+            <label>Email Address</label>
+            <input type="text" placeholder="SunnyBites@gmail.com" required>
+        </div>
+
+        <div class="column">
+        <div class="input-box">
+            <label>Phone Number</label>
+            <input type="number" placeholder="Enter phone number" required>
+        </div>
+
+
+        <div class="input-box">
+            <label>Birthdate</label>
+            <input type="date" placeholder="Enter Birthdate" required>
+        </div>
+    </div>
+
+    <div class="gender-box">
+        <h3>Gender</h3>
+        <div class="gender-option">
+           <div class="gender">
+              <input type="radio" id="check" name="gender">
+              <label for="check">Male</label>
+           </div>
+
+           <div class="gender">
+            <input type="radio" id="check-female" name="gender" checked>
+            <label for="check-female">Female</label>
+         </div>
+
+         <div class="gender">
+            <input type="radio" id="check-other" name="gender">
+            <label for="check-other">Other</label>
+         </div>
+        </div>
+    </div>
+
+    <div class="input-box address">
+        <label>Address</label>
+        <input type="text" placeholder="4176 Meadowvale Street" required>
+        <input type="text" placeholder="Enter 2nd street address" required>
+        <div class="column">
+            <div class="select-box">
+                <select>
+                    <option hidden>Country</option>
+                    <option>Armenia</option>
+                    <option>Belgium</option>
+                    <option>China</option>
+                    <option>Denmark</option>
+                    <option>Egypt</option>
+                    <option>Ghana</option>
+                    <option>Holland</option>
+                    <option>India</option>
+                    <option>Japan</option>
+                    <option>Kenya</option>
+                    <option>Lebanon</option>
+                    <option>Malaysia</option>
+                    <option>New Zealand</option>
+                    <option>Oman</option>
+                    <option>Poland</option>
+                    <option>Qatar</option>
+                    <option>Russia</option>
+                    <option>Switzerland</option>
+                    <option>Tanzania</option>
+                    <option>Uganda</option>
+                    <option>Venezuela</option>
+                    <option>Wales</option>
+                    <option>Yemen</option>
+                    <option>Zambia</option>
+                </select>
+            </div>
+            <input type="text" placeholder="City" required>
+        </div>
+        
+        <div class="column">
+            <input type="text" placeholder="Town" required>
+            <input type="number" placeholder="Enter Postal code" required>
+        </div>
+    </div>
+
+    <button>Submit</button>
+
+     </form>
+
+    </div>
+    
+</section>
+
+
+
+  <footer>
+    <section class="footer">
+      <div class="box-container">
+         <div class="box">
+             <h3>Quick Links</h3>
+             <a href="#">Home</a>
+             <a href="#">About</a>
+             <a href="#">All Food</a>
+             <a href="#">Reviews</a>
+             <a href="#">Contact us</a>
+         </div>
+ 
+         <div class="box">
+             <h3>Extra Links</h3>
+             <a href="#">our account</a>
+             <a href="#">my food</a>
+             <a href="#">best food</a>
+         </div>
+ 
+         <div class="box">
+             <h3>Locations</h3>
+             <a href="#">Toronto</a>
+             <a href="#">Missisauga</a>
+             <a href="#">Scarborough</a>
+             <a href="#">Peterborough</a>
+             <a href="#">Downtown Toronto</a>
+         </div>
+ 
+         <div class="box">
+             <h3>Contact Info</h3>
+             <a href="#">(+437)-267-7358</a>
+             <a href="#">dmatrevi@my.centennialcollege.ca</a>
+             <a href="#">Toronto, Ontario</a>
+             <img src="images/credit card.jpg" alt="">
+         </div>
+ 
+         <div class="credit"> Made by <span> Matrevi Adzoa Dzifa</span> |&copy; all rights reserved</div>
+      </div>
+  </footer>
+</body>
+</html>
